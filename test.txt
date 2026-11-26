@@ -1,4 +1,0 @@
-my_favorate_car = Maclaren
-name = Mobin
-major = CS
-
